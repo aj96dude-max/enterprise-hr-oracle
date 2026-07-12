@@ -1,0 +1,84 @@
+================================================================================
+                    ENTERPRISE EMPLOYEE HR SYSTEM - ORACLE
+                             DEPENDENCIES MANIFEST
+================================================================================
+Generated Date: July 13, 2026
+App Name:       enterprise-hr-oracle
+Version:        0.0.0
+Framework:      React 19 + TypeScript + Vite
+
+--------------------------------------------------------------------------------
+1. RUNTIME DEPENDENCIES (Production)
+--------------------------------------------------------------------------------
+These packages are bundled into the production build and required at runtime
+for the application UI, state management, and data parsing features.
+
+• react (@19.2.7)
+  - Purpose: Core JavaScript library for building component-based user interfaces.
+  - Role: Powers all functional components, hooks, state, and rendering hierarchy.
+
+• react-dom (@19.2.7)
+  - Purpose: Entry point of the DOM-related rendering methods for React.
+  - Role: Bridges core React components to the web browser's DOM structure.
+
+• lucide-react (@1.24.0)
+  - Purpose: Modern, lightweight SVG icon library for React.
+  - Role: Provides consistent, scalable, and responsive UI icons across dashboards,
+    employee directories, search inputs, and navigation headers.
+
+• papaparse (@5.5.4)
+  - Purpose: Fast and powerful in-browser CSV parser and data writer.
+  - Role: Handles bulk employee data import/export, CSV spreadsheet processing,
+    and structured tabular data ingestion.
+
+• @types/papaparse (@5.5.2)
+  - Purpose: TypeScript type definitions for PapaParse.
+  - Role: Provides strict typing and autocomplete support when working with CSV
+    records, parsing options, and error handling in TypeScript.
+
+
+--------------------------------------------------------------------------------
+2. DEVELOPMENT DEPENDENCIES (Build Tools & Type Checking)
+--------------------------------------------------------------------------------
+These packages are used during local development, type checking, linting, and
+bundling for production deployment.
+
+• vite (@8.1.1)
+  - Purpose: Next-generation frontend build tool and local dev server.
+  - Role: Delivers instant Hot Module Replacement (HMR) during dev and builds
+    optimized production assets using Rollup under the hood.
+
+• @vitejs/plugin-react (@6.0.3)
+  - Purpose: Official React support plugin for Vite.
+  - Role: Enables JSX/TSX transformation, Fast Refresh, and modern Oxc optimizations.
+
+• typescript (~6.0.2)
+  - Purpose: Strongly typed programming language that compiles to clean JavaScript.
+  - Role: Enforces compile-time type safety across all components, hooks, utilities,
+    and employee data structures (`src/types.ts`).
+
+• oxlint (@1.71.0)
+  - Purpose: Ultra-fast JavaScript and TypeScript linter powered by the Oxc compiler.
+  - Role: Catches code quality issues, unused variables, and React rules violations
+    at high speeds without slowing down the development cycle.
+
+• @types/node (@24.13.2)
+  - Purpose: TypeScript type definitions for Node.js core modules.
+  - Role: Enables type-safe usage of environment variables and build scripts.
+
+• @types/react (@19.2.17)
+  - Purpose: TypeScript type definitions for React 19.
+  - Role: Provides precise types for JSX elements, components, event handlers, and hooks.
+
+• @types/react-dom (@19.2.3)
+  - Purpose: TypeScript type definitions for React DOM.
+  - Role: Provides type definitions for DOM rendering roots and portals.
+
+
+--------------------------------------------------------------------------------
+3. RUNTIME & SYSTEM REQUIREMENTS
+--------------------------------------------------------------------------------
+• Node.js:  v18.0.0 or higher (v20+ recommended for Vite 8 / React 19 build pipeline)
+• Package Manager: npm (recommended), pnpm, or yarn
+• Browser Support: Modern browsers with ES6 module and ES2022+ features enabled
+================================================================================

@@ -1,0 +1,3381 @@
+[
+  {
+    "id": "EMP-1001",
+    "fullName": "Olivia Hernandez",
+    "phones": [
+      "+1 (217) 223-1031"
+    ],
+    "emailCorporate": "olivia.hernandez.1@aegis-solutions.com",
+    "emailPersonal": "olivia_hernandez_1@gmail.com",
+    "address": "1603 Orrington Ave #Ste 101, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 142,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1002",
+    "fullName": "William Walker",
+    "phones": [
+      "+1 (234) 246-1062"
+    ],
+    "emailCorporate": "william.walker.2@aegis-solutions.com",
+    "emailPersonal": "william_walker_2@gmail.com",
+    "address": "191 Peachtree St NE #Ste 102, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 149,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1003",
+    "fullName": "Evelyn Hill",
+    "phones": [
+      "+1 (251) 269-1093"
+    ],
+    "emailCorporate": "evelyn.hill.3@aegis-solutions.com",
+    "emailPersonal": "evelyn_hill_3@gmail.com",
+    "address": "127 Public Square #Ste 103, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 156,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1004",
+    "fullName": "Levi Stewart",
+    "phones": [
+      "+1 (268) 292-1124"
+    ],
+    "emailCorporate": "levi.stewart.4@aegis-solutions.com",
+    "emailPersonal": "levi_stewart_4@gmail.com",
+    "address": "450 Mission St #Ste 104, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 163,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1005",
+    "fullName": "Ella Bell",
+    "phones": [
+      "+1 (285) 315-1155"
+    ],
+    "emailCorporate": "ella.bell.5@aegis-solutions.com",
+    "emailPersonal": "ella_bell_5@gmail.com",
+    "address": "1603 Orrington Ave #Ste 105, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 170,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1006",
+    "fullName": "Anthony James",
+    "phones": [
+      "+1 (302) 338-1186"
+    ],
+    "emailCorporate": "anthony.james.6@aegis-solutions.com",
+    "emailPersonal": "anthony_james_6@gmail.com",
+    "address": "191 Peachtree St NE #Ste 106, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 177,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1007",
+    "fullName": "Hannah Taylor",
+    "phones": [
+      "+1 (319) 361-1217"
+    ],
+    "emailCorporate": "hannah.taylor.7@aegis-solutions.com",
+    "emailPersonal": "hannah_taylor_7@gmail.com",
+    "address": "127 Public Square #Ste 107, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 138,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1008",
+    "fullName": "Christian Lewis",
+    "phones": [
+      "+1 (336) 384-1248"
+    ],
+    "emailCorporate": "christian.lewis.8@aegis-solutions.com",
+    "emailPersonal": "christian_lewis_8@gmail.com",
+    "address": "450 Mission St #Ste 108, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 145,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1009",
+    "fullName": "Lily Adams",
+    "phones": [
+      "+1 (353) 407-1279"
+    ],
+    "emailCorporate": "lily.adams.9@aegis-solutions.com",
+    "emailPersonal": "lily_adams_9@gmail.com",
+    "address": "1603 Orrington Ave #Ste 109, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 152,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1010",
+    "fullName": "Caleb Collins",
+    "phones": [
+      "+1 (370) 430-1310"
+    ],
+    "emailCorporate": "caleb.collins.10@aegis-solutions.com",
+    "emailPersonal": "caleb_collins_10@gmail.com",
+    "address": "191 Peachtree St NE #Ste 110, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 159,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1011",
+    "fullName": "Aurora Reed",
+    "phones": [
+      "+1 (387) 453-1341"
+    ],
+    "emailCorporate": "aurora.reed.11@aegis-solutions.com",
+    "emailPersonal": "aurora_reed_11@gmail.com",
+    "address": "127 Public Square #Ste 111, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 166,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1012",
+    "fullName": "David Bennett",
+    "phones": [
+      "+1 (404) 476-1372"
+    ],
+    "emailCorporate": "david.bennett.12@aegis-solutions.com",
+    "emailPersonal": "david_bennett_12@gmail.com",
+    "address": "450 Mission St #Ste 112, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": null,
+    "missingFields": [
+      "Total Logged Hours"
+    ]
+  },
+  {
+    "id": "EMP-1013",
+    "fullName": "Ava Wilson",
+    "phones": [
+      "+1 (421) 499-1403"
+    ],
+    "emailCorporate": "ava.wilson.13@aegis-solutions.com",
+    "emailPersonal": "ava_wilson_13@gmail.com",
+    "address": "1603 Orrington Ave #Ste 113, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 180,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1014",
+    "fullName": "Benjamin Harris",
+    "phones": [
+      "+1 (438) 522-1434"
+    ],
+    "emailCorporate": "benjamin.harris.14@aegis-solutions.com",
+    "emailPersonal": "benjamin_harris_14@gmail.com",
+    "address": "191 Peachtree St NE #Ste 114, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 141,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1015",
+    "fullName": "Harper Green",
+    "phones": [
+      "+1 (455) 545-1465"
+    ],
+    "emailCorporate": "harper.green.15@aegis-solutions.com",
+    "emailPersonal": "harper_green_15@gmail.com",
+    "address": "127 Public Square #Ste 115, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 148,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1016",
+    "fullName": "Daniel Torres",
+    "phones": [
+      "+1 (472) 568-1496"
+    ],
+    "emailCorporate": "daniel.torres.16@aegis-solutions.com",
+    "emailPersonal": "daniel_torres_16@gmail.com",
+    "address": "450 Mission St #Ste 116, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 155,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1017",
+    "fullName": "Scarlett Peterson",
+    "phones": [
+      "+1 (489) 591-1527"
+    ],
+    "emailCorporate": "scarlett.peterson.17@aegis-solutions.com",
+    "emailPersonal": "scarlett_peterson_17@gmail.com",
+    "address": "1603 Orrington Ave #Ste 117, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 162,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1018",
+    "fullName": "Christopher Watson",
+    "phones": [
+      "+1 (506) 614-1558"
+    ],
+    "emailCorporate": "christopher.watson.18@aegis-solutions.com",
+    "emailPersonal": "christopher_watson_18@gmail.com",
+    "address": "191 Peachtree St NE #Ste 118, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 169,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1019",
+    "fullName": "Riley Miller",
+    "phones": [
+      "+1 (523) 637-1589"
+    ],
+    "emailCorporate": "riley.miller.19@aegis-solutions.com",
+    "emailPersonal": "riley_miller_19@gmail.com",
+    "address": "127 Public Square #Ste 119, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 176,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1020",
+    "fullName": "Julian Lee",
+    "phones": [
+      "+1 (540) 660-1620"
+    ],
+    "emailCorporate": "julian.lee.20@aegis-solutions.com",
+    "emailPersonal": "julian_lee_20@gmail.com",
+    "address": "450 Mission St #Ste 120, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 137,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1021",
+    "fullName": "Samantha King",
+    "phones": [
+      "+1 (557) 683-1651"
+    ],
+    "emailCorporate": "samantha.king.21@aegis-solutions.com",
+    "emailPersonal": "samantha_king_21@gmail.com",
+    "address": "1603 Orrington Ave #Ste 121, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 144,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1022",
+    "fullName": "Dominic Evans",
+    "phones": [
+      "+1 (574) 706-1682"
+    ],
+    "emailCorporate": "dominic.evans.22@aegis-solutions.com",
+    "emailPersonal": "dominic_evans_22@gmail.com",
+    "address": "191 Peachtree St NE #Ste 122, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 151,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1023",
+    "fullName": "Sophia Rogers",
+    "phones": [
+      "+1 (591) 729-1713"
+    ],
+    "emailCorporate": "sophia.rogers.23@aegis-solutions.com",
+    "emailPersonal": "sophia_rogers_23@gmail.com",
+    "address": "127 Public Square #Ste 123, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 158,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1024",
+    "fullName": "Noah Richardson",
+    "phones": [
+      "+1 (608) 752-1744"
+    ],
+    "emailCorporate": "noah.richardson.24@aegis-solutions.com",
+    "emailPersonal": "noah_richardson_24@gmail.com",
+    "address": "450 Mission St #Ste 124, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 165,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1025",
+    "fullName": "Mia Mendoza",
+    "phones": [
+      "+1 (625) 775-1775"
+    ],
+    "emailCorporate": "mia.mendoza.25@aegis-solutions.com",
+    "emailPersonal": "mia_mendoza_25@gmail.com",
+    "address": "1603 Orrington Ave #Ste 125, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 172,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1026",
+    "fullName": "Henry White",
+    "phones": [
+      "+1 (642) 798-1806"
+    ],
+    "emailCorporate": "henry.white.26@aegis-solutions.com",
+    "emailPersonal": "henry_white_26@gmail.com",
+    "address": "191 Peachtree St NE #Ste 126, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 179,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1027",
+    "fullName": "Elizabeth Sanchez",
+    "phones": [
+      "+1 (659) 821-1837"
+    ],
+    "emailCorporate": "elizabeth.sanchez.27@aegis-solutions.com",
+    "emailPersonal": "elizabeth_sanchez_27@gmail.com",
+    "address": "127 Public Square #Ste 127, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 140,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1028",
+    "fullName": "Samuel Carter",
+    "phones": [
+      "+1 (676) 844-1868"
+    ],
+    "emailCorporate": "samuel.carter.28@aegis-solutions.com",
+    "emailPersonal": "samuel_carter_28@gmail.com",
+    "address": "450 Mission St #Ste 128, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 147,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1029",
+    "fullName": "Aria Rivera",
+    "phones": [
+      "+1 (693) 867-1899"
+    ],
+    "emailCorporate": "aria.rivera.29@aegis-solutions.com",
+    "emailPersonal": "aria_rivera_29@gmail.com",
+    "address": "1603 Orrington Ave #Ste 129, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 154,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1030",
+    "fullName": "Joshua Cox",
+    "phones": [
+      "+1 (710) 890-1930"
+    ],
+    "emailCorporate": "joshua.cox.30@aegis-solutions.com",
+    "emailPersonal": "joshua_cox_30@gmail.com",
+    "address": "191 Peachtree St NE #Ste 130, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 161,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1031",
+    "fullName": "Penelope Rodas",
+    "phones": [
+      "+1 (727) 213-1961"
+    ],
+    "emailCorporate": "penelope.rodas.31@aegis-solutions.com",
+    "emailPersonal": "penelope_rodas_31@gmail.com",
+    "address": "127 Public Square #Ste 131, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 168,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1032",
+    "fullName": "Aaron Jackson",
+    "phones": [
+      "+1 (744) 236-1992"
+    ],
+    "emailCorporate": "aaron.jackson.32@aegis-solutions.com",
+    "emailPersonal": "aaron_jackson_32@gmail.com",
+    "address": "450 Mission St #Ste 132, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 175,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1033",
+    "fullName": "Leah Young",
+    "phones": [
+      "+1 (761) 259-2023"
+    ],
+    "emailCorporate": "leah.young.33@aegis-solutions.com",
+    "emailPersonal": "leah_young_33@gmail.com",
+    "address": "1603 Orrington Ave #Ste 133, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 136,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1034",
+    "fullName": "Connor Mitchell",
+    "phones": [
+      "+1 (778) 282-2054"
+    ],
+    "emailCorporate": "connor.mitchell.34@aegis-solutions.com",
+    "emailPersonal": "connor_mitchell_34@gmail.com",
+    "address": "191 Peachtree St NE #Ste 134, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 143,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1035",
+    "fullName": "Chloe Nguyen",
+    "phones": [
+      "+1 (795) 305-2085"
+    ],
+    "emailCorporate": "chloe.nguyen.35@aegis-solutions.com",
+    "emailPersonal": "chloe_nguyen_35@gmail.com",
+    "address": "127 Public Square #Ste 135, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 150,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1036",
+    "fullName": "Mason Howard",
+    "phones": [
+      "+1 (812) 328-2116"
+    ],
+    "emailCorporate": "mason.howard.36@aegis-solutions.com",
+    "emailPersonal": "mason_howard_36@gmail.com",
+    "address": "450 Mission St #Ste 136, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 157,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1037",
+    "fullName": "Amelia Chen",
+    "phones": [
+      "+1 (829) 351-2147"
+    ],
+    "emailCorporate": "amelia.chen.37@aegis-solutions.com",
+    "emailPersonal": "amelia_chen_37@gmail.com",
+    "address": "1603 Orrington Ave #Ste 137, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 164,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1038",
+    "fullName": "Jack Moore",
+    "phones": [
+      "+1 (846) 374-2178"
+    ],
+    "emailCorporate": "jack.moore.38@aegis-solutions.com",
+    "emailPersonal": "jack_moore_38@gmail.com",
+    "address": "191 Peachtree St NE #Ste 138, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 171,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1039",
+    "fullName": "Sofia Perez",
+    "phones": [
+      "+1 (863) 397-2209"
+    ],
+    "emailCorporate": "sofia.perez.39@aegis-solutions.com",
+    "emailPersonal": "sofia_perez_39@gmail.com",
+    "address": "127 Public Square #Ste 139, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 178,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1040",
+    "fullName": "Gabriel Ramirez",
+    "phones": [
+      "+1 (880) 420-2240"
+    ],
+    "emailCorporate": "gabriel.ramirez.40@aegis-solutions.com",
+    "emailPersonal": "gabriel_ramirez_40@gmail.com",
+    "address": "450 Mission St #Ste 140, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 139,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1041",
+    "fullName": "Oliver Flores",
+    "phones": [
+      "+1 (897) 443-2271"
+    ],
+    "emailCorporate": "oliver.flores.41@aegis-solutions.com",
+    "emailPersonal": "oliver_flores_41@gmail.com",
+    "address": "1603 Orrington Ave #Ste 141, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 146,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1042",
+    "fullName": "Nathan Gomez",
+    "phones": [
+      "+1 (214) 466-2302"
+    ],
+    "emailCorporate": "nathan.gomez.42@aegis-solutions.com",
+    "emailPersonal": "nathan_gomez_42@gmail.com",
+    "address": "191 Peachtree St NE #Ste 142, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 153,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1043",
+    "fullName": "Clara Reyes",
+    "phones": [
+      "+1 (231) 489-2333"
+    ],
+    "emailCorporate": "clara.reyes.43@aegis-solutions.com",
+    "emailPersonal": "clara_reyes_43@gmail.com",
+    "address": "127 Public Square #Ste 143, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 160,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1044",
+    "fullName": "Thomas Thomas",
+    "phones": [
+      "+1 (248) 512-2364"
+    ],
+    "emailCorporate": "thomas.thomas.44@aegis-solutions.com",
+    "emailPersonal": "thomas_thomas_44@gmail.com",
+    "address": "450 Mission St #Ste 144, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 167,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1045",
+    "fullName": "Violet Robinson",
+    "phones": [
+      "+1 (265) 535-2395"
+    ],
+    "emailCorporate": "violet.robinson.45@aegis-solutions.com",
+    "emailPersonal": "Data not available for this record.",
+    "address": "1603 Orrington Ave #Ste 145, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 174,
+    "missingFields": [
+      "Personal Email"
+    ]
+  },
+  {
+    "id": "EMP-1046",
+    "fullName": "Marcus Nelson",
+    "phones": [
+      "+1 (282) 558-2426"
+    ],
+    "emailCorporate": "marcus.nelson.46@aegis-solutions.com",
+    "emailPersonal": "marcus_nelson_46@gmail.com",
+    "address": "191 Peachtree St NE #Ste 146, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 135,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1047",
+    "fullName": "Emma Edwards",
+    "phones": [
+      "+1 (299) 581-2457"
+    ],
+    "emailCorporate": "emma.edwards.47@aegis-solutions.com",
+    "emailPersonal": "emma_edwards_47@gmail.com",
+    "address": "127 Public Square #Ste 147, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 142,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1048",
+    "fullName": "James Bailey",
+    "phones": [
+      "+1 (316) 604-2488"
+    ],
+    "emailCorporate": "james.bailey.48@aegis-solutions.com",
+    "emailPersonal": "james_bailey_48@gmail.com",
+    "address": "450 Mission St #Ste 148, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 149,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1049",
+    "fullName": "Abigail Gray",
+    "phones": [
+      "+1 (333) 627-2519"
+    ],
+    "emailCorporate": "abigail.gray.49@aegis-solutions.com",
+    "emailPersonal": "abigail_gray_49@gmail.com",
+    "address": "1603 Orrington Ave #Ste 149, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 156,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1050",
+    "fullName": "Sebastian Anderson",
+    "phones": [
+      "+1 (350) 650-2550"
+    ],
+    "emailCorporate": "sebastian.anderson.50@aegis-solutions.com",
+    "emailPersonal": "sebastian_anderson_50@gmail.com",
+    "address": "191 Peachtree St NE #Ste 100, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 163,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1051",
+    "fullName": "Madison Clark",
+    "phones": [
+      "+1 (367) 673-2581"
+    ],
+    "emailCorporate": "madison.clark.51@aegis-solutions.com",
+    "emailPersonal": "madison_clark_51@gmail.com",
+    "address": "127 Public Square #Ste 101, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 170,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1052",
+    "fullName": "John Baker",
+    "phones": [
+      "+1 (384) 696-2612"
+    ],
+    "emailCorporate": "john.baker.52@aegis-solutions.com",
+    "emailPersonal": "john_baker_52@gmail.com",
+    "address": "450 Mission St #Ste 102, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 177,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1053",
+    "fullName": "Nora Parker",
+    "phones": [
+      "+1 (401) 719-2643"
+    ],
+    "emailCorporate": "nora.parker.53@aegis-solutions.com",
+    "emailPersonal": "nora_parker_53@gmail.com",
+    "address": "1603 Orrington Ave #Ste 103, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 138,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1054",
+    "fullName": "Hunter Cooper",
+    "phones": [
+      "+1 (418) 742-2674"
+    ],
+    "emailCorporate": "hunter.cooper.54@aegis-solutions.com",
+    "emailPersonal": "hunter_cooper_54@gmail.com",
+    "address": "191 Peachtree St NE #Ste 104, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 145,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1055",
+    "fullName": "Eleanor Brooks",
+    "phones": [
+      "+1 (435) 765-2705"
+    ],
+    "emailCorporate": "eleanor.brooks.55@aegis-solutions.com",
+    "emailPersonal": "eleanor_brooks_55@gmail.com",
+    "address": "127 Public Square #Ste 105, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 152,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1056",
+    "fullName": "Isaac Davis",
+    "phones": [
+      "+1 (452) 788-2736"
+    ],
+    "emailCorporate": "isaac.davis.56@aegis-solutions.com",
+    "emailPersonal": "isaac_davis_56@gmail.com",
+    "address": "450 Mission St #Ste 106, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 159,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1057",
+    "fullName": "Savannah Gonzalez",
+    "phones": [
+      "+1 (469) 811-2767"
+    ],
+    "emailCorporate": "savannah.gonzalez.57@aegis-solutions.com",
+    "emailPersonal": "savannah_gonzalez_57@gmail.com",
+    "address": "1603 Orrington Ave #Ste 107, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 166,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1058",
+    "fullName": "Liam Scott",
+    "phones": [
+      "+1 (486) 834-2798"
+    ],
+    "emailCorporate": "liam.scott.58@aegis-solutions.com",
+    "emailPersonal": "liam_scott_58@gmail.com",
+    "address": "191 Peachtree St NE #Ste 108, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 173,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1059",
+    "fullName": "Isabella Turner",
+    "phones": [
+      "+1 (503) 857-2829"
+    ],
+    "emailCorporate": "isabella.turner.59@aegis-solutions.com",
+    "emailPersonal": "isabella_turner_59@gmail.com",
+    "address": "127 Public Square #Ste 109, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 180,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1060",
+    "fullName": "Lucas Morgan",
+    "phones": [
+      "+1 (520) 880-2860"
+    ],
+    "emailCorporate": "lucas.morgan.60@aegis-solutions.com",
+    "emailPersonal": "lucas_morgan_60@gmail.com",
+    "address": "450 Mission St #Ste 110, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 141,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1061",
+    "fullName": "Emily Wood",
+    "phones": [
+      "+1 (537) 203-2891"
+    ],
+    "emailCorporate": "emily.wood.61@aegis-solutions.com",
+    "emailPersonal": "emily_wood_61@gmail.com",
+    "address": "1603 Orrington Ave #Ste 111, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 148,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1062",
+    "fullName": "Matthew Sinha",
+    "phones": [
+      "+1 (554) 226-2922"
+    ],
+    "emailCorporate": "matthew.sinha.62@aegis-solutions.com",
+    "emailPersonal": "matthew_sinha_62@gmail.com",
+    "address": "191 Peachtree St NE #Ste 112, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 155,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1063",
+    "fullName": "Victoria Lopez",
+    "phones": [
+      "+1 (571) 249-2953"
+    ],
+    "emailCorporate": "victoria.lopez.63@aegis-solutions.com",
+    "emailPersonal": "victoria_lopez_63@gmail.com",
+    "address": "127 Public Square #Ste 113, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 162,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1064",
+    "fullName": "Andrew Wright",
+    "phones": [
+      "+1 (588) 272-2984"
+    ],
+    "emailCorporate": "andrew.wright.64@aegis-solutions.com",
+    "emailPersonal": "andrew_wright_64@gmail.com",
+    "address": "450 Mission St #Ste 114, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 169,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1065",
+    "fullName": "Zoey Phillips",
+    "phones": [
+      "+1 (605) 295-3015"
+    ],
+    "emailCorporate": "zoey.phillips.65@aegis-solutions.com",
+    "emailPersonal": "zoey_phillips_65@gmail.com",
+    "address": "1603 Orrington Ave #Ste 115, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 176,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1066",
+    "fullName": "Adrian Cook",
+    "phones": [
+      "+1 (622) 318-3046"
+    ],
+    "emailCorporate": "adrian.cook.66@aegis-solutions.com",
+    "emailPersonal": "adrian_cook_66@gmail.com",
+    "address": "191 Peachtree St NE #Ste 116, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 137,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1067",
+    "fullName": "Natalie Diaz",
+    "phones": [
+      "+1 (639) 341-3077"
+    ],
+    "emailCorporate": "natalie.diaz.67@aegis-solutions.com",
+    "emailPersonal": "natalie_diaz_67@gmail.com",
+    "address": "127 Public Square #Ste 117, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 144,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1068",
+    "fullName": "Cameron Park",
+    "phones": [
+      "+1 (656) 364-3108"
+    ],
+    "emailCorporate": "cameron.park.68@aegis-solutions.com",
+    "emailPersonal": "cameron_park_68@gmail.com",
+    "address": "450 Mission St #Ste 118, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 151,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1069",
+    "fullName": "Elena Thompson",
+    "phones": [
+      "+1 (673) 387-3139"
+    ],
+    "emailCorporate": "elena.thompson.69@aegis-solutions.com",
+    "emailPersonal": "elena_thompson_69@gmail.com",
+    "address": "1603 Orrington Ave #Ste 119, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 158,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1070",
+    "fullName": "Ethan Allen",
+    "phones": [
+      "+1 (690) 410-3170"
+    ],
+    "emailCorporate": "ethan.allen.70@aegis-solutions.com",
+    "emailPersonal": "ethan_allen_70@gmail.com",
+    "address": "191 Peachtree St NE #Ste 120, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 165,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1071",
+    "fullName": "Charlotte Roberts",
+    "phones": [
+      "+1 (707) 433-3201"
+    ],
+    "emailCorporate": "charlotte.roberts.71@aegis-solutions.com",
+    "emailPersonal": "charlotte_roberts_71@gmail.com",
+    "address": "127 Public Square #Ste 121, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 172,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1072",
+    "fullName": "Theodore Murphy",
+    "phones": [
+      "+1 (724) 456-3232"
+    ],
+    "emailCorporate": "theodore.murphy.72@aegis-solutions.com",
+    "emailPersonal": "theodore_murphy_72@gmail.com",
+    "address": "450 Mission St #Ste 122, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 179,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1073",
+    "fullName": "Avery Ward",
+    "phones": [
+      "+1 (741) 479-3263"
+    ],
+    "emailCorporate": "avery.ward.73@aegis-solutions.com",
+    "emailPersonal": "avery_ward_73@gmail.com",
+    "address": "1603 Orrington Ave #Ste 123, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 140,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1074",
+    "fullName": "Joseph Sterling",
+    "phones": [
+      "+1 (758) 502-3294"
+    ],
+    "emailCorporate": "joseph.sterling.74@aegis-solutions.com",
+    "emailPersonal": "joseph_sterling_74@gmail.com",
+    "address": "191 Peachtree St NE #Ste 124, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 147,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1075",
+    "fullName": "Grace Martin",
+    "phones": [
+      "+1 (775) 525-3325"
+    ],
+    "emailCorporate": "grace.martin.75@aegis-solutions.com",
+    "emailPersonal": "grace_martin_75@gmail.com",
+    "address": "127 Public Square #Ste 125, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 154,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1076",
+    "fullName": "Ryan Hall",
+    "phones": [
+      "+1 (792) 548-3356"
+    ],
+    "emailCorporate": "ryan.hall.76@aegis-solutions.com",
+    "emailPersonal": "ryan_hall_76@gmail.com",
+    "address": "450 Mission St #Ste 126, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 161,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1077",
+    "fullName": "Layanan Campbell",
+    "phones": [
+      "+1 (809) 571-3387"
+    ],
+    "emailCorporate": "layanan.campbell.77@aegis-solutions.com",
+    "emailPersonal": "layanan_campbell_77@gmail.com",
+    "address": "1603 Orrington Ave #Ste 127, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 168,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1078",
+    "fullName": "Charles Morris",
+    "phones": [
+      "+1 (826) 594-3418"
+    ],
+    "emailCorporate": "charles.morris.78@aegis-solutions.com",
+    "emailPersonal": "charles_morris_78@gmail.com",
+    "address": "191 Peachtree St NE #Ste 128, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 175,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1079",
+    "fullName": "Hazel Kelly",
+    "phones": [
+      "+1 (843) 617-3449"
+    ],
+    "emailCorporate": "hazel.kelly.79@aegis-solutions.com",
+    "emailPersonal": "hazel_kelly_79@gmail.com",
+    "address": "127 Public Square #Ste 129, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 136,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1080",
+    "fullName": "Alexander Vance",
+    "phones": [
+      "+1 (860) 640-3480"
+    ],
+    "emailCorporate": "alexander.vance.80@aegis-solutions.com",
+    "emailPersonal": "alexander_vance_80@gmail.com",
+    "address": "450 Mission St #Ste 130, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 143,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1081",
+    "fullName": "Olivia Hernandez",
+    "phones": [
+      "+1 (877) 663-3511"
+    ],
+    "emailCorporate": "olivia.hernandez.81@aegis-solutions.com",
+    "emailPersonal": "olivia_hernandez_81@gmail.com",
+    "address": "1603 Orrington Ave #Ste 131, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 150,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1082",
+    "fullName": "William Walker",
+    "phones": [
+      "+1 (894) 686-3542"
+    ],
+    "emailCorporate": "william.walker.82@aegis-solutions.com",
+    "emailPersonal": "william_walker_82@gmail.com",
+    "address": "191 Peachtree St NE #Ste 132, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 157,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1083",
+    "fullName": "Evelyn Hill",
+    "phones": [
+      "+1 (211) 709-3573"
+    ],
+    "emailCorporate": "evelyn.hill.83@aegis-solutions.com",
+    "emailPersonal": "evelyn_hill_83@gmail.com",
+    "address": "127 Public Square #Ste 133, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 164,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1084",
+    "fullName": "Levi Stewart",
+    "phones": [
+      "+1 (228) 732-3604"
+    ],
+    "emailCorporate": "levi.stewart.84@aegis-solutions.com",
+    "emailPersonal": "levi_stewart_84@gmail.com",
+    "address": "450 Mission St #Ste 134, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 171,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1085",
+    "fullName": "Ella Bell",
+    "phones": [
+      "+1 (245) 755-3635"
+    ],
+    "emailCorporate": "ella.bell.85@aegis-solutions.com",
+    "emailPersonal": "ella_bell_85@gmail.com",
+    "address": "1603 Orrington Ave #Ste 135, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 178,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1086",
+    "fullName": "Anthony James",
+    "phones": [
+      "+1 (262) 778-3666"
+    ],
+    "emailCorporate": "anthony.james.86@aegis-solutions.com",
+    "emailPersonal": "anthony_james_86@gmail.com",
+    "address": "191 Peachtree St NE #Ste 136, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 139,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1087",
+    "fullName": "Hannah Taylor",
+    "phones": [
+      "+1 (279) 801-3697"
+    ],
+    "emailCorporate": "hannah.taylor.87@aegis-solutions.com",
+    "emailPersonal": "hannah_taylor_87@gmail.com",
+    "address": "127 Public Square #Ste 137, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 146,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1088",
+    "fullName": "Christian Lewis",
+    "phones": [
+      "+1 (296) 824-3728"
+    ],
+    "emailCorporate": "christian.lewis.88@aegis-solutions.com",
+    "emailPersonal": "christian_lewis_88@gmail.com",
+    "address": "450 Mission St #Ste 138, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 153,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1089",
+    "fullName": "Lily Adams",
+    "phones": [],
+    "emailCorporate": "lily.adams.89@aegis-solutions.com",
+    "emailPersonal": "lily_adams_89@gmail.com",
+    "address": "1603 Orrington Ave #Ste 139, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 160,
+    "missingFields": [
+      "Phone Number"
+    ]
+  },
+  {
+    "id": "EMP-1090",
+    "fullName": "Caleb Collins",
+    "phones": [
+      "+1 (330) 870-3790"
+    ],
+    "emailCorporate": "caleb.collins.90@aegis-solutions.com",
+    "emailPersonal": "caleb_collins_90@gmail.com",
+    "address": "191 Peachtree St NE #Ste 140, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 167,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1091",
+    "fullName": "Aurora Reed",
+    "phones": [
+      "+1 (347) 893-3821"
+    ],
+    "emailCorporate": "aurora.reed.91@aegis-solutions.com",
+    "emailPersonal": "aurora_reed_91@gmail.com",
+    "address": "127 Public Square #Ste 141, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 174,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1092",
+    "fullName": "David Bennett",
+    "phones": [
+      "+1 (364) 216-3852"
+    ],
+    "emailCorporate": "david.bennett.92@aegis-solutions.com",
+    "emailPersonal": "david_bennett_92@gmail.com",
+    "address": "450 Mission St #Ste 142, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 135,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1093",
+    "fullName": "Ava Wilson",
+    "phones": [
+      "+1 (381) 239-3883"
+    ],
+    "emailCorporate": "ava.wilson.93@aegis-solutions.com",
+    "emailPersonal": "ava_wilson_93@gmail.com",
+    "address": "1603 Orrington Ave #Ste 143, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 142,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1094",
+    "fullName": "Benjamin Harris",
+    "phones": [
+      "+1 (398) 262-3914"
+    ],
+    "emailCorporate": "benjamin.harris.94@aegis-solutions.com",
+    "emailPersonal": "benjamin_harris_94@gmail.com",
+    "address": "191 Peachtree St NE #Ste 144, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 149,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1095",
+    "fullName": "Harper Green",
+    "phones": [
+      "+1 (415) 285-3945"
+    ],
+    "emailCorporate": "harper.green.95@aegis-solutions.com",
+    "emailPersonal": "harper_green_95@gmail.com",
+    "address": "127 Public Square #Ste 145, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 156,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1096",
+    "fullName": "Daniel Torres",
+    "phones": [
+      "+1 (432) 308-3976"
+    ],
+    "emailCorporate": "daniel.torres.96@aegis-solutions.com",
+    "emailPersonal": "daniel_torres_96@gmail.com",
+    "address": "450 Mission St #Ste 146, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 163,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1097",
+    "fullName": "Scarlett Peterson",
+    "phones": [
+      "+1 (449) 331-4007"
+    ],
+    "emailCorporate": "scarlett.peterson.97@aegis-solutions.com",
+    "emailPersonal": "scarlett_peterson_97@gmail.com",
+    "address": "1603 Orrington Ave #Ste 147, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 170,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1098",
+    "fullName": "Christopher Watson",
+    "phones": [
+      "+1 (466) 354-4038"
+    ],
+    "emailCorporate": "christopher.watson.98@aegis-solutions.com",
+    "emailPersonal": "christopher_watson_98@gmail.com",
+    "address": "191 Peachtree St NE #Ste 148, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 177,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1099",
+    "fullName": "Riley Miller",
+    "phones": [
+      "+1 (483) 377-4069"
+    ],
+    "emailCorporate": "riley.miller.99@aegis-solutions.com",
+    "emailPersonal": "riley_miller_99@gmail.com",
+    "address": "127 Public Square #Ste 149, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 138,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1100",
+    "fullName": "Julian Lee",
+    "phones": [
+      "+1 (500) 400-4100"
+    ],
+    "emailCorporate": "julian.lee.100@aegis-solutions.com",
+    "emailPersonal": "julian_lee_100@gmail.com",
+    "address": "450 Mission St #Ste 100, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 145,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1101",
+    "fullName": "Samantha King",
+    "phones": [
+      "+1 (517) 423-4131"
+    ],
+    "emailCorporate": "samantha.king.101@aegis-solutions.com",
+    "emailPersonal": "samantha_king_101@gmail.com",
+    "address": "1603 Orrington Ave #Ste 101, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 152,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1102",
+    "fullName": "Dominic Evans",
+    "phones": [
+      "+1 (534) 446-4162"
+    ],
+    "emailCorporate": "dominic.evans.102@aegis-solutions.com",
+    "emailPersonal": "dominic_evans_102@gmail.com",
+    "address": "191 Peachtree St NE #Ste 102, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 159,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1103",
+    "fullName": "Sophia Rogers",
+    "phones": [
+      "+1 (551) 469-4193"
+    ],
+    "emailCorporate": "sophia.rogers.103@aegis-solutions.com",
+    "emailPersonal": "sophia_rogers_103@gmail.com",
+    "address": "127 Public Square #Ste 103, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 166,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1104",
+    "fullName": "Noah Richardson",
+    "phones": [
+      "+1 (568) 492-4224"
+    ],
+    "emailCorporate": "noah.richardson.104@aegis-solutions.com",
+    "emailPersonal": "noah_richardson_104@gmail.com",
+    "address": "450 Mission St #Ste 104, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 173,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1105",
+    "fullName": "Mia Mendoza",
+    "phones": [
+      "+1 (585) 515-4255"
+    ],
+    "emailCorporate": "mia.mendoza.105@aegis-solutions.com",
+    "emailPersonal": "mia_mendoza_105@gmail.com",
+    "address": "1603 Orrington Ave #Ste 105, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 180,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1106",
+    "fullName": "Henry White",
+    "phones": [
+      "+1 (602) 538-4286"
+    ],
+    "emailCorporate": "henry.white.106@aegis-solutions.com",
+    "emailPersonal": "henry_white_106@gmail.com",
+    "address": "191 Peachtree St NE #Ste 106, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 141,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1107",
+    "fullName": "Elizabeth Sanchez",
+    "phones": [
+      "+1 (619) 561-4317"
+    ],
+    "emailCorporate": "elizabeth.sanchez.107@aegis-solutions.com",
+    "emailPersonal": "elizabeth_sanchez_107@gmail.com",
+    "address": "127 Public Square #Ste 107, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 148,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1108",
+    "fullName": "Samuel Carter",
+    "phones": [
+      "+1 (636) 584-4348"
+    ],
+    "emailCorporate": "samuel.carter.108@aegis-solutions.com",
+    "emailPersonal": "samuel_carter_108@gmail.com",
+    "address": "450 Mission St #Ste 108, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 155,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1109",
+    "fullName": "Aria Rivera",
+    "phones": [
+      "+1 (653) 607-4379"
+    ],
+    "emailCorporate": "aria.rivera.109@aegis-solutions.com",
+    "emailPersonal": "aria_rivera_109@gmail.com",
+    "address": "1603 Orrington Ave #Ste 109, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 162,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1110",
+    "fullName": "Joshua Cox",
+    "phones": [
+      "+1 (670) 630-4410"
+    ],
+    "emailCorporate": "joshua.cox.110@aegis-solutions.com",
+    "emailPersonal": "joshua_cox_110@gmail.com",
+    "address": "191 Peachtree St NE #Ste 110, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 169,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1111",
+    "fullName": "Penelope Rodas",
+    "phones": [
+      "+1 (687) 653-4441"
+    ],
+    "emailCorporate": "penelope.rodas.111@aegis-solutions.com",
+    "emailPersonal": "penelope_rodas_111@gmail.com",
+    "address": "127 Public Square #Ste 111, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 176,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1112",
+    "fullName": "Aaron Jackson",
+    "phones": [
+      "+1 (704) 676-4472"
+    ],
+    "emailCorporate": "aaron.jackson.112@aegis-solutions.com",
+    "emailPersonal": "aaron_jackson_112@gmail.com",
+    "address": "450 Mission St #Ste 112, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 137,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1113",
+    "fullName": "Leah Young",
+    "phones": [
+      "+1 (721) 699-4503"
+    ],
+    "emailCorporate": "leah.young.113@aegis-solutions.com",
+    "emailPersonal": "leah_young_113@gmail.com",
+    "address": "1603 Orrington Ave #Ste 113, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 144,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1114",
+    "fullName": "Connor Mitchell",
+    "phones": [
+      "+1 (738) 722-4534"
+    ],
+    "emailCorporate": "connor.mitchell.114@aegis-solutions.com",
+    "emailPersonal": "connor_mitchell_114@gmail.com",
+    "address": "191 Peachtree St NE #Ste 114, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 151,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1115",
+    "fullName": "Chloe Nguyen",
+    "phones": [
+      "+1 (755) 745-4565"
+    ],
+    "emailCorporate": "chloe.nguyen.115@aegis-solutions.com",
+    "emailPersonal": "chloe_nguyen_115@gmail.com",
+    "address": "127 Public Square #Ste 115, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 158,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1116",
+    "fullName": "Mason Howard",
+    "phones": [
+      "+1 (772) 768-4596"
+    ],
+    "emailCorporate": "mason.howard.116@aegis-solutions.com",
+    "emailPersonal": "mason_howard_116@gmail.com",
+    "address": "450 Mission St #Ste 116, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 165,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1117",
+    "fullName": "Amelia Chen",
+    "phones": [
+      "+1 (789) 791-4627"
+    ],
+    "emailCorporate": "amelia.chen.117@aegis-solutions.com",
+    "emailPersonal": "amelia_chen_117@gmail.com",
+    "address": "1603 Orrington Ave #Ste 117, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 172,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1118",
+    "fullName": "Jack Moore",
+    "phones": [
+      "+1 (806) 814-4658"
+    ],
+    "emailCorporate": "jack.moore.118@aegis-solutions.com",
+    "emailPersonal": "jack_moore_118@gmail.com",
+    "address": "191 Peachtree St NE #Ste 118, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 179,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1119",
+    "fullName": "Sofia Perez",
+    "phones": [
+      "+1 (823) 837-4689"
+    ],
+    "emailCorporate": "sofia.perez.119@aegis-solutions.com",
+    "emailPersonal": "sofia_perez_119@gmail.com",
+    "address": "127 Public Square #Ste 119, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 140,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1120",
+    "fullName": "Gabriel Ramirez",
+    "phones": [
+      "+1 (840) 860-4720"
+    ],
+    "emailCorporate": "gabriel.ramirez.120@aegis-solutions.com",
+    "emailPersonal": "gabriel_ramirez_120@gmail.com",
+    "address": "450 Mission St #Ste 120, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 147,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1121",
+    "fullName": "Oliver Flores",
+    "phones": [
+      "+1 (857) 883-4751"
+    ],
+    "emailCorporate": "oliver.flores.121@aegis-solutions.com",
+    "emailPersonal": "oliver_flores_121@gmail.com",
+    "address": "1603 Orrington Ave #Ste 121, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 154,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1122",
+    "fullName": "Nathan Gomez",
+    "phones": [
+      "+1 (874) 206-4782"
+    ],
+    "emailCorporate": "nathan.gomez.122@aegis-solutions.com",
+    "emailPersonal": "nathan_gomez_122@gmail.com",
+    "address": "191 Peachtree St NE #Ste 122, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 161,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1123",
+    "fullName": "Clara Reyes",
+    "phones": [
+      "+1 (891) 229-4813"
+    ],
+    "emailCorporate": "clara.reyes.123@aegis-solutions.com",
+    "emailPersonal": "clara_reyes_123@gmail.com",
+    "address": "127 Public Square #Ste 123, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 168,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1124",
+    "fullName": "Thomas Thomas",
+    "phones": [
+      "+1 (208) 252-4844"
+    ],
+    "emailCorporate": "thomas.thomas.124@aegis-solutions.com",
+    "emailPersonal": "thomas_thomas_124@gmail.com",
+    "address": "450 Mission St #Ste 124, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 175,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1125",
+    "fullName": "Violet Robinson",
+    "phones": [
+      "+1 (225) 275-4875"
+    ],
+    "emailCorporate": "violet.robinson.125@aegis-solutions.com",
+    "emailPersonal": "violet_robinson_125@gmail.com",
+    "address": "1603 Orrington Ave #Ste 125, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 136,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1126",
+    "fullName": "Marcus Nelson",
+    "phones": [
+      "+1 (242) 298-4906"
+    ],
+    "emailCorporate": "marcus.nelson.126@aegis-solutions.com",
+    "emailPersonal": "marcus_nelson_126@gmail.com",
+    "address": "191 Peachtree St NE #Ste 126, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 143,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1127",
+    "fullName": "Emma Edwards",
+    "phones": [
+      "+1 (259) 321-4937"
+    ],
+    "emailCorporate": "emma.edwards.127@aegis-solutions.com",
+    "emailPersonal": "emma_edwards_127@gmail.com",
+    "address": "127 Public Square #Ste 127, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 150,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1128",
+    "fullName": "James Bailey",
+    "phones": [
+      "+1 (276) 344-4968"
+    ],
+    "emailCorporate": "james.bailey.128@aegis-solutions.com",
+    "emailPersonal": "james_bailey_128@gmail.com",
+    "address": "450 Mission St #Ste 128, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 157,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1129",
+    "fullName": "Abigail Gray",
+    "phones": [
+      "+1 (293) 367-4999"
+    ],
+    "emailCorporate": "abigail.gray.129@aegis-solutions.com",
+    "emailPersonal": "abigail_gray_129@gmail.com",
+    "address": "1603 Orrington Ave #Ste 129, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 164,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1130",
+    "fullName": "Sebastian Anderson",
+    "phones": [
+      "+1 (310) 390-5030"
+    ],
+    "emailCorporate": "sebastian.anderson.130@aegis-solutions.com",
+    "emailPersonal": "sebastian_anderson_130@gmail.com",
+    "address": "191 Peachtree St NE #Ste 130, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 171,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1131",
+    "fullName": "Madison Clark",
+    "phones": [
+      "+1 (327) 413-5061"
+    ],
+    "emailCorporate": "madison.clark.131@aegis-solutions.com",
+    "emailPersonal": "madison_clark_131@gmail.com",
+    "address": "127 Public Square #Ste 131, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 178,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1132",
+    "fullName": "John Baker",
+    "phones": [
+      "+1 (344) 436-5092"
+    ],
+    "emailCorporate": "john.baker.132@aegis-solutions.com",
+    "emailPersonal": "john_baker_132@gmail.com",
+    "address": "450 Mission St #Ste 132, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 139,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1133",
+    "fullName": "Nora Parker",
+    "phones": [
+      "+1 (361) 459-5123"
+    ],
+    "emailCorporate": "nora.parker.133@aegis-solutions.com",
+    "emailPersonal": "nora_parker_133@gmail.com",
+    "address": "1603 Orrington Ave #Ste 133, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 146,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1134",
+    "fullName": "Hunter Cooper",
+    "phones": [
+      "+1 (378) 482-5154"
+    ],
+    "emailCorporate": "hunter.cooper.134@aegis-solutions.com",
+    "emailPersonal": "hunter_cooper_134@gmail.com",
+    "address": "191 Peachtree St NE #Ste 134, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 153,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1135",
+    "fullName": "Eleanor Brooks",
+    "phones": [
+      "+1 (395) 505-5185"
+    ],
+    "emailCorporate": "eleanor.brooks.135@aegis-solutions.com",
+    "emailPersonal": "eleanor_brooks_135@gmail.com",
+    "address": "127 Public Square #Ste 135, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 160,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1136",
+    "fullName": "Isaac Davis",
+    "phones": [
+      "+1 (412) 528-5216"
+    ],
+    "emailCorporate": "isaac.davis.136@aegis-solutions.com",
+    "emailPersonal": "isaac_davis_136@gmail.com",
+    "address": "450 Mission St #Ste 136, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 167,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1137",
+    "fullName": "Savannah Gonzalez",
+    "phones": [
+      "+1 (429) 551-5247"
+    ],
+    "emailCorporate": "savannah.gonzalez.137@aegis-solutions.com",
+    "emailPersonal": "savannah_gonzalez_137@gmail.com",
+    "address": "1603 Orrington Ave #Ste 137, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 174,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1138",
+    "fullName": "Liam Scott",
+    "phones": [
+      "+1 (446) 574-5278"
+    ],
+    "emailCorporate": "liam.scott.138@aegis-solutions.com",
+    "emailPersonal": "liam_scott_138@gmail.com",
+    "address": "191 Peachtree St NE #Ste 138, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 135,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1139",
+    "fullName": "Isabella Turner",
+    "phones": [
+      "+1 (463) 597-5309"
+    ],
+    "emailCorporate": "isabella.turner.139@aegis-solutions.com",
+    "emailPersonal": "isabella_turner_139@gmail.com",
+    "address": "127 Public Square #Ste 139, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 142,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1140",
+    "fullName": "Lucas Morgan",
+    "phones": [
+      "+1 (480) 620-5340"
+    ],
+    "emailCorporate": "lucas.morgan.140@aegis-solutions.com",
+    "emailPersonal": "lucas_morgan_140@gmail.com",
+    "address": "450 Mission St #Ste 140, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 149,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1141",
+    "fullName": "Emily Wood",
+    "phones": [
+      "+1 (497) 643-5371"
+    ],
+    "emailCorporate": "emily.wood.141@aegis-solutions.com",
+    "emailPersonal": "emily_wood_141@gmail.com",
+    "address": "1603 Orrington Ave #Ste 141, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 156,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1142",
+    "fullName": "Matthew Sinha",
+    "phones": [
+      "+1 (514) 666-5402"
+    ],
+    "emailCorporate": "matthew.sinha.142@aegis-solutions.com",
+    "emailPersonal": "matthew_sinha_142@gmail.com",
+    "address": "191 Peachtree St NE #Ste 142, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 163,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1143",
+    "fullName": "Victoria Lopez",
+    "phones": [
+      "+1 (531) 689-5433"
+    ],
+    "emailCorporate": "victoria.lopez.143@aegis-solutions.com",
+    "emailPersonal": "victoria_lopez_143@gmail.com",
+    "address": "127 Public Square #Ste 143, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 170,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1144",
+    "fullName": "Andrew Wright",
+    "phones": [
+      "+1 (548) 712-5464"
+    ],
+    "emailCorporate": "andrew.wright.144@aegis-solutions.com",
+    "emailPersonal": "andrew_wright_144@gmail.com",
+    "address": "450 Mission St #Ste 144, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 177,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1145",
+    "fullName": "Zoey Phillips",
+    "phones": [
+      "+1 (565) 735-5495"
+    ],
+    "emailCorporate": "zoey.phillips.145@aegis-solutions.com",
+    "emailPersonal": "zoey_phillips_145@gmail.com",
+    "address": "1603 Orrington Ave #Ste 145, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 138,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1146",
+    "fullName": "Adrian Cook",
+    "phones": [
+      "+1 (582) 758-5526"
+    ],
+    "emailCorporate": "adrian.cook.146@aegis-solutions.com",
+    "emailPersonal": "adrian_cook_146@gmail.com",
+    "address": "191 Peachtree St NE #Ste 146, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 145,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1147",
+    "fullName": "Natalie Diaz",
+    "phones": [
+      "+1 (599) 781-5557"
+    ],
+    "emailCorporate": "natalie.diaz.147@aegis-solutions.com",
+    "emailPersonal": "natalie_diaz_147@gmail.com",
+    "address": "127 Public Square #Ste 147, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 152,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1148",
+    "fullName": "Cameron Park",
+    "phones": [
+      "+1 (616) 804-5588"
+    ],
+    "emailCorporate": "cameron.park.148@aegis-solutions.com",
+    "emailPersonal": "cameron_park_148@gmail.com",
+    "address": "450 Mission St #Ste 148, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 159,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1149",
+    "fullName": "Elena Thompson",
+    "phones": [
+      "+1 (633) 827-5619"
+    ],
+    "emailCorporate": "elena.thompson.149@aegis-solutions.com",
+    "emailPersonal": "elena_thompson_149@gmail.com",
+    "address": "1603 Orrington Ave #Ste 149, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 166,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1150",
+    "fullName": "Ethan Allen",
+    "phones": [
+      "+1 (650) 850-5650"
+    ],
+    "emailCorporate": "ethan.allen.150@aegis-solutions.com",
+    "emailPersonal": "ethan_allen_150@gmail.com",
+    "address": "191 Peachtree St NE #Ste 100, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 173,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1151",
+    "fullName": "Charlotte Roberts",
+    "phones": [
+      "+1 (667) 873-5681"
+    ],
+    "emailCorporate": "charlotte.roberts.151@aegis-solutions.com",
+    "emailPersonal": "charlotte_roberts_151@gmail.com",
+    "address": "127 Public Square #Ste 101, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 180,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1152",
+    "fullName": "Theodore Murphy",
+    "phones": [
+      "+1 (684) 896-5712"
+    ],
+    "emailCorporate": "theodore.murphy.152@aegis-solutions.com",
+    "emailPersonal": "theodore_murphy_152@gmail.com",
+    "address": "450 Mission St #Ste 102, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 141,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1153",
+    "fullName": "Avery Ward",
+    "phones": [
+      "+1 (701) 219-5743"
+    ],
+    "emailCorporate": "avery.ward.153@aegis-solutions.com",
+    "emailPersonal": "avery_ward_153@gmail.com",
+    "address": "1603 Orrington Ave #Ste 103, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 148,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1154",
+    "fullName": "Joseph Sterling",
+    "phones": [
+      "+1 (718) 242-5774"
+    ],
+    "emailCorporate": "joseph.sterling.154@aegis-solutions.com",
+    "emailPersonal": "joseph_sterling_154@gmail.com",
+    "address": "191 Peachtree St NE #Ste 104, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 155,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1155",
+    "fullName": "Grace Martin",
+    "phones": [
+      "+1 (735) 265-5805"
+    ],
+    "emailCorporate": "grace.martin.155@aegis-solutions.com",
+    "emailPersonal": "grace_martin_155@gmail.com",
+    "address": "127 Public Square #Ste 105, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 162,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1156",
+    "fullName": "Ryan Hall",
+    "phones": [
+      "+1 (752) 288-5836"
+    ],
+    "emailCorporate": "ryan.hall.156@aegis-solutions.com",
+    "emailPersonal": "ryan_hall_156@gmail.com",
+    "address": "450 Mission St #Ste 106, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 169,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1157",
+    "fullName": "Layanan Campbell",
+    "phones": [
+      "+1 (769) 311-5867"
+    ],
+    "emailCorporate": "layanan.campbell.157@aegis-solutions.com",
+    "emailPersonal": "layanan_campbell_157@gmail.com",
+    "address": "1603 Orrington Ave #Ste 107, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 176,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1158",
+    "fullName": "Charles Morris",
+    "phones": [
+      "+1 (786) 334-5898"
+    ],
+    "emailCorporate": "charles.morris.158@aegis-solutions.com",
+    "emailPersonal": "charles_morris_158@gmail.com",
+    "address": "191 Peachtree St NE #Ste 108, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 137,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1159",
+    "fullName": "Hazel Kelly",
+    "phones": [
+      "+1 (803) 357-5929"
+    ],
+    "emailCorporate": "hazel.kelly.159@aegis-solutions.com",
+    "emailPersonal": "hazel_kelly_159@gmail.com",
+    "address": "127 Public Square #Ste 109, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 144,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1160",
+    "fullName": "Alexander Vance",
+    "phones": [
+      "+1 (820) 380-5960"
+    ],
+    "emailCorporate": "alexander.vance.160@aegis-solutions.com",
+    "emailPersonal": "alexander_vance_160@gmail.com",
+    "address": "450 Mission St #Ste 110, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 151,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1161",
+    "fullName": "Olivia Hernandez",
+    "phones": [
+      "+1 (837) 403-5991"
+    ],
+    "emailCorporate": "olivia.hernandez.161@aegis-solutions.com",
+    "emailPersonal": "olivia_hernandez_161@gmail.com",
+    "address": "1603 Orrington Ave #Ste 111, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 158,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1162",
+    "fullName": "William Walker",
+    "phones": [
+      "+1 (854) 426-6022"
+    ],
+    "emailCorporate": "william.walker.162@aegis-solutions.com",
+    "emailPersonal": "william_walker_162@gmail.com",
+    "address": "191 Peachtree St NE #Ste 112, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 165,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1163",
+    "fullName": "Evelyn Hill",
+    "phones": [
+      "+1 (871) 449-6053"
+    ],
+    "emailCorporate": "evelyn.hill.163@aegis-solutions.com",
+    "emailPersonal": "evelyn_hill_163@gmail.com",
+    "address": "127 Public Square #Ste 113, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 172,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1164",
+    "fullName": "Levi Stewart",
+    "phones": [
+      "+1 (888) 472-6084"
+    ],
+    "emailCorporate": "levi.stewart.164@aegis-solutions.com",
+    "emailPersonal": "levi_stewart_164@gmail.com",
+    "address": "450 Mission St #Ste 114, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 179,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1165",
+    "fullName": "Ella Bell",
+    "phones": [
+      "+1 (205) 495-6115"
+    ],
+    "emailCorporate": "ella.bell.165@aegis-solutions.com",
+    "emailPersonal": "ella_bell_165@gmail.com",
+    "address": "1603 Orrington Ave #Ste 115, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 140,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1166",
+    "fullName": "Anthony James",
+    "phones": [
+      "+1 (222) 518-6146"
+    ],
+    "emailCorporate": "anthony.james.166@aegis-solutions.com",
+    "emailPersonal": "anthony_james_166@gmail.com",
+    "address": "191 Peachtree St NE #Ste 116, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 147,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1167",
+    "fullName": "Hannah Taylor",
+    "phones": [
+      "+1 (239) 541-6177"
+    ],
+    "emailCorporate": "hannah.taylor.167@aegis-solutions.com",
+    "emailPersonal": "hannah_taylor_167@gmail.com",
+    "address": "127 Public Square #Ste 117, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 154,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1168",
+    "fullName": "Christian Lewis",
+    "phones": [
+      "+1 (256) 564-6208"
+    ],
+    "emailCorporate": "christian.lewis.168@aegis-solutions.com",
+    "emailPersonal": "christian_lewis_168@gmail.com",
+    "address": "450 Mission St #Ste 118, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 161,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1169",
+    "fullName": "Lily Adams",
+    "phones": [
+      "+1 (273) 587-6239"
+    ],
+    "emailCorporate": "lily.adams.169@aegis-solutions.com",
+    "emailPersonal": "lily_adams_169@gmail.com",
+    "address": "1603 Orrington Ave #Ste 119, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 168,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1170",
+    "fullName": "Caleb Collins",
+    "phones": [
+      "+1 (290) 610-6270"
+    ],
+    "emailCorporate": "caleb.collins.170@aegis-solutions.com",
+    "emailPersonal": "caleb_collins_170@gmail.com",
+    "address": "191 Peachtree St NE #Ste 120, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 175,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1171",
+    "fullName": "Aurora Reed",
+    "phones": [
+      "+1 (307) 633-6301"
+    ],
+    "emailCorporate": "aurora.reed.171@aegis-solutions.com",
+    "emailPersonal": "aurora_reed_171@gmail.com",
+    "address": "127 Public Square #Ste 121, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 136,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1172",
+    "fullName": "David Bennett",
+    "phones": [
+      "+1 (324) 656-6332"
+    ],
+    "emailCorporate": "david.bennett.172@aegis-solutions.com",
+    "emailPersonal": "david_bennett_172@gmail.com",
+    "address": "450 Mission St #Ste 122, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 143,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1173",
+    "fullName": "Ava Wilson",
+    "phones": [
+      "+1 (341) 679-6363"
+    ],
+    "emailCorporate": "ava.wilson.173@aegis-solutions.com",
+    "emailPersonal": "ava_wilson_173@gmail.com",
+    "address": "1603 Orrington Ave #Ste 123, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 150,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1174",
+    "fullName": "Benjamin Harris",
+    "phones": [
+      "+1 (358) 702-6394"
+    ],
+    "emailCorporate": "benjamin.harris.174@aegis-solutions.com",
+    "emailPersonal": "benjamin_harris_174@gmail.com",
+    "address": "191 Peachtree St NE #Ste 124, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 157,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1175",
+    "fullName": "Harper Green",
+    "phones": [
+      "+1 (375) 725-6425"
+    ],
+    "emailCorporate": "harper.green.175@aegis-solutions.com",
+    "emailPersonal": "harper_green_175@gmail.com",
+    "address": "127 Public Square #Ste 125, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 164,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1176",
+    "fullName": "Daniel Torres",
+    "phones": [
+      "+1 (392) 748-6456"
+    ],
+    "emailCorporate": "daniel.torres.176@aegis-solutions.com",
+    "emailPersonal": "daniel_torres_176@gmail.com",
+    "address": "450 Mission St #Ste 126, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 171,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1177",
+    "fullName": "Scarlett Peterson",
+    "phones": [
+      "+1 (409) 771-6487"
+    ],
+    "emailCorporate": "scarlett.peterson.177@aegis-solutions.com",
+    "emailPersonal": "scarlett_peterson_177@gmail.com",
+    "address": "1603 Orrington Ave #Ste 127, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 178,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1178",
+    "fullName": "Christopher Watson",
+    "phones": [
+      "+1 (426) 794-6518"
+    ],
+    "emailCorporate": "christopher.watson.178@aegis-solutions.com",
+    "emailPersonal": "christopher_watson_178@gmail.com",
+    "address": "191 Peachtree St NE #Ste 128, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 139,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1179",
+    "fullName": "Riley Miller",
+    "phones": [
+      "+1 (443) 817-6549"
+    ],
+    "emailCorporate": "riley.miller.179@aegis-solutions.com",
+    "emailPersonal": "riley_miller_179@gmail.com",
+    "address": "127 Public Square #Ste 129, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 146,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1180",
+    "fullName": "Julian Lee",
+    "phones": [
+      "+1 (460) 840-6580"
+    ],
+    "emailCorporate": "julian.lee.180@aegis-solutions.com",
+    "emailPersonal": "julian_lee_180@gmail.com",
+    "address": "450 Mission St #Ste 130, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 153,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1181",
+    "fullName": "Samantha King",
+    "phones": [
+      "+1 (477) 863-6611"
+    ],
+    "emailCorporate": "samantha.king.181@aegis-solutions.com",
+    "emailPersonal": "samantha_king_181@gmail.com",
+    "address": "1603 Orrington Ave #Ste 131, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 160,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1182",
+    "fullName": "Dominic Evans",
+    "phones": [
+      "+1 (494) 886-6642"
+    ],
+    "emailCorporate": "dominic.evans.182@aegis-solutions.com",
+    "emailPersonal": "dominic_evans_182@gmail.com",
+    "address": "191 Peachtree St NE #Ste 132, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 167,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1183",
+    "fullName": "Sophia Rogers",
+    "phones": [
+      "+1 (511) 209-6673"
+    ],
+    "emailCorporate": "sophia.rogers.183@aegis-solutions.com",
+    "emailPersonal": "sophia_rogers_183@gmail.com",
+    "address": "127 Public Square #Ste 133, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 174,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1184",
+    "fullName": "Noah Richardson",
+    "phones": [
+      "+1 (528) 232-6704"
+    ],
+    "emailCorporate": "noah.richardson.184@aegis-solutions.com",
+    "emailPersonal": "noah_richardson_184@gmail.com",
+    "address": "450 Mission St #Ste 134, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 135,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1185",
+    "fullName": "Mia Mendoza",
+    "phones": [
+      "+1 (545) 255-6735"
+    ],
+    "emailCorporate": "mia.mendoza.185@aegis-solutions.com",
+    "emailPersonal": "mia_mendoza_185@gmail.com",
+    "address": "1603 Orrington Ave #Ste 135, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 142,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1186",
+    "fullName": "Henry White",
+    "phones": [
+      "+1 (562) 278-6766"
+    ],
+    "emailCorporate": "henry.white.186@aegis-solutions.com",
+    "emailPersonal": "henry_white_186@gmail.com",
+    "address": "191 Peachtree St NE #Ste 136, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 149,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1187",
+    "fullName": "Elizabeth Sanchez",
+    "phones": [
+      "+1 (579) 301-6797"
+    ],
+    "emailCorporate": "elizabeth.sanchez.187@aegis-solutions.com",
+    "emailPersonal": "elizabeth_sanchez_187@gmail.com",
+    "address": "127 Public Square #Ste 137, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 156,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1188",
+    "fullName": "Samuel Carter",
+    "phones": [
+      "+1 (596) 324-6828"
+    ],
+    "emailCorporate": "samuel.carter.188@aegis-solutions.com",
+    "emailPersonal": "samuel_carter_188@gmail.com",
+    "address": "450 Mission St #Ste 138, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 163,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1189",
+    "fullName": "Aria Rivera",
+    "phones": [
+      "+1 (613) 347-6859"
+    ],
+    "emailCorporate": "aria.rivera.189@aegis-solutions.com",
+    "emailPersonal": "aria_rivera_189@gmail.com",
+    "address": "1603 Orrington Ave #Ste 139, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 170,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1190",
+    "fullName": "Joshua Cox",
+    "phones": [
+      "+1 (630) 370-6890"
+    ],
+    "emailCorporate": "joshua.cox.190@aegis-solutions.com",
+    "emailPersonal": "joshua_cox_190@gmail.com",
+    "address": "191 Peachtree St NE #Ste 140, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 177,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1191",
+    "fullName": "Penelope Rodas",
+    "phones": [
+      "+1 (647) 393-6921"
+    ],
+    "emailCorporate": "penelope.rodas.191@aegis-solutions.com",
+    "emailPersonal": "penelope_rodas_191@gmail.com",
+    "address": "127 Public Square #Ste 141, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 138,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1192",
+    "fullName": "Aaron Jackson",
+    "phones": [
+      "+1 (664) 416-6952"
+    ],
+    "emailCorporate": "aaron.jackson.192@aegis-solutions.com",
+    "emailPersonal": "aaron_jackson_192@gmail.com",
+    "address": "450 Mission St #Ste 142, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 145,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1193",
+    "fullName": "Leah Young",
+    "phones": [
+      "+1 (681) 439-6983"
+    ],
+    "emailCorporate": "leah.young.193@aegis-solutions.com",
+    "emailPersonal": "leah_young_193@gmail.com",
+    "address": "1603 Orrington Ave #Ste 143, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 152,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1194",
+    "fullName": "Connor Mitchell",
+    "phones": [
+      "+1 (698) 462-7014"
+    ],
+    "emailCorporate": "connor.mitchell.194@aegis-solutions.com",
+    "emailPersonal": "connor_mitchell_194@gmail.com",
+    "address": "191 Peachtree St NE #Ste 144, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 159,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1195",
+    "fullName": "Chloe Nguyen",
+    "phones": [
+      "+1 (715) 485-7045"
+    ],
+    "emailCorporate": "chloe.nguyen.195@aegis-solutions.com",
+    "emailPersonal": "chloe_nguyen_195@gmail.com",
+    "address": "127 Public Square #Ste 145, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 166,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1196",
+    "fullName": "Mason Howard",
+    "phones": [
+      "+1 (732) 508-7076"
+    ],
+    "emailCorporate": "mason.howard.196@aegis-solutions.com",
+    "emailPersonal": "mason_howard_196@gmail.com",
+    "address": "450 Mission St #Ste 146, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 173,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1197",
+    "fullName": "Amelia Chen",
+    "phones": [
+      "+1 (749) 531-7107"
+    ],
+    "emailCorporate": "amelia.chen.197@aegis-solutions.com",
+    "emailPersonal": "amelia_chen_197@gmail.com",
+    "address": "1603 Orrington Ave #Ste 147, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 180,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1198",
+    "fullName": "Jack Moore",
+    "phones": [
+      "+1 (766) 554-7138"
+    ],
+    "emailCorporate": "jack.moore.198@aegis-solutions.com",
+    "emailPersonal": "jack_moore_198@gmail.com",
+    "address": "191 Peachtree St NE #Ste 148, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 141,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1199",
+    "fullName": "Sofia Perez",
+    "phones": [
+      "+1 (783) 577-7169"
+    ],
+    "emailCorporate": "sofia.perez.199@aegis-solutions.com",
+    "emailPersonal": "sofia_perez_199@gmail.com",
+    "address": "127 Public Square #Ste 149, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 148,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1200",
+    "fullName": "Gabriel Ramirez",
+    "phones": [
+      "+1 (800) 600-7200"
+    ],
+    "emailCorporate": "gabriel.ramirez.200@aegis-solutions.com",
+    "emailPersonal": "gabriel_ramirez_200@gmail.com",
+    "address": "450 Mission St #Ste 100, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 155,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1201",
+    "fullName": "Oliver Flores",
+    "phones": [
+      "+1 (817) 623-7231"
+    ],
+    "emailCorporate": "oliver.flores.201@aegis-solutions.com",
+    "emailPersonal": "oliver_flores_201@gmail.com",
+    "address": "1603 Orrington Ave #Ste 101, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 162,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1202",
+    "fullName": "Nathan Gomez",
+    "phones": [
+      "+1 (834) 646-7262"
+    ],
+    "emailCorporate": "nathan.gomez.202@aegis-solutions.com",
+    "emailPersonal": "nathan_gomez_202@gmail.com",
+    "address": "191 Peachtree St NE #Ste 102, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 169,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1203",
+    "fullName": "Clara Reyes",
+    "phones": [
+      "+1 (851) 669-7293"
+    ],
+    "emailCorporate": "clara.reyes.203@aegis-solutions.com",
+    "emailPersonal": "clara_reyes_203@gmail.com",
+    "address": "127 Public Square #Ste 103, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 176,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1204",
+    "fullName": "Thomas Thomas",
+    "phones": [
+      "+1 (868) 692-7324"
+    ],
+    "emailCorporate": "thomas.thomas.204@aegis-solutions.com",
+    "emailPersonal": "thomas_thomas_204@gmail.com",
+    "address": "450 Mission St #Ste 104, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 137,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1205",
+    "fullName": "Violet Robinson",
+    "phones": [
+      "+1 (885) 715-7355"
+    ],
+    "emailCorporate": "violet.robinson.205@aegis-solutions.com",
+    "emailPersonal": "violet_robinson_205@gmail.com",
+    "address": "1603 Orrington Ave #Ste 105, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 144,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1206",
+    "fullName": "Marcus Nelson",
+    "phones": [
+      "+1 (202) 738-7386"
+    ],
+    "emailCorporate": "marcus.nelson.206@aegis-solutions.com",
+    "emailPersonal": "marcus_nelson_206@gmail.com",
+    "address": "191 Peachtree St NE #Ste 106, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 151,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1207",
+    "fullName": "Emma Edwards",
+    "phones": [
+      "+1 (219) 761-7417"
+    ],
+    "emailCorporate": "emma.edwards.207@aegis-solutions.com",
+    "emailPersonal": "emma_edwards_207@gmail.com",
+    "address": "127 Public Square #Ste 107, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 158,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1208",
+    "fullName": "James Bailey",
+    "phones": [
+      "+1 (236) 784-7448"
+    ],
+    "emailCorporate": "james.bailey.208@aegis-solutions.com",
+    "emailPersonal": "james_bailey_208@gmail.com",
+    "address": "450 Mission St #Ste 108, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 165,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1209",
+    "fullName": "Abigail Gray",
+    "phones": [
+      "+1 (253) 807-7479"
+    ],
+    "emailCorporate": "abigail.gray.209@aegis-solutions.com",
+    "emailPersonal": "abigail_gray_209@gmail.com",
+    "address": "1603 Orrington Ave #Ste 109, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 172,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1210",
+    "fullName": "Sebastian Anderson",
+    "phones": [
+      "+1 (270) 830-7510"
+    ],
+    "emailCorporate": "sebastian.anderson.210@aegis-solutions.com",
+    "emailPersonal": "sebastian_anderson_210@gmail.com",
+    "address": "191 Peachtree St NE #Ste 110, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 179,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1211",
+    "fullName": "Madison Clark",
+    "phones": [
+      "+1 (287) 853-7541"
+    ],
+    "emailCorporate": "madison.clark.211@aegis-solutions.com",
+    "emailPersonal": "madison_clark_211@gmail.com",
+    "address": "127 Public Square #Ste 111, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 140,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1212",
+    "fullName": "John Baker",
+    "phones": [
+      "+1 (304) 876-7572"
+    ],
+    "emailCorporate": "john.baker.212@aegis-solutions.com",
+    "emailPersonal": "john_baker_212@gmail.com",
+    "address": "450 Mission St #Ste 112, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 147,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1213",
+    "fullName": "Nora Parker",
+    "phones": [
+      "+1 (321) 899-7603"
+    ],
+    "emailCorporate": "nora.parker.213@aegis-solutions.com",
+    "emailPersonal": "nora_parker_213@gmail.com",
+    "address": "1603 Orrington Ave #Ste 113, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 154,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1214",
+    "fullName": "Hunter Cooper",
+    "phones": [
+      "+1 (338) 222-7634"
+    ],
+    "emailCorporate": "hunter.cooper.214@aegis-solutions.com",
+    "emailPersonal": "hunter_cooper_214@gmail.com",
+    "address": "191 Peachtree St NE #Ste 114, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 161,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1215",
+    "fullName": "Eleanor Brooks",
+    "phones": [
+      "+1 (355) 245-7665"
+    ],
+    "emailCorporate": "eleanor.brooks.215@aegis-solutions.com",
+    "emailPersonal": "eleanor_brooks_215@gmail.com",
+    "address": "127 Public Square #Ste 115, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 168,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1216",
+    "fullName": "Isaac Davis",
+    "phones": [
+      "+1 (372) 268-7696"
+    ],
+    "emailCorporate": "isaac.davis.216@aegis-solutions.com",
+    "emailPersonal": "isaac_davis_216@gmail.com",
+    "address": "450 Mission St #Ste 116, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 175,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1217",
+    "fullName": "Savannah Gonzalez",
+    "phones": [
+      "+1 (389) 291-7727"
+    ],
+    "emailCorporate": "savannah.gonzalez.217@aegis-solutions.com",
+    "emailPersonal": "savannah_gonzalez_217@gmail.com",
+    "address": "1603 Orrington Ave #Ste 117, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 136,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1218",
+    "fullName": "Liam Scott",
+    "phones": [
+      "+1 (406) 314-7758"
+    ],
+    "emailCorporate": "liam.scott.218@aegis-solutions.com",
+    "emailPersonal": "liam_scott_218@gmail.com",
+    "address": "191 Peachtree St NE #Ste 118, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 143,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1219",
+    "fullName": "Isabella Turner",
+    "phones": [
+      "+1 (423) 337-7789"
+    ],
+    "emailCorporate": "isabella.turner.219@aegis-solutions.com",
+    "emailPersonal": "isabella_turner_219@gmail.com",
+    "address": "127 Public Square #Ste 119, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 150,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1220",
+    "fullName": "Lucas Morgan",
+    "phones": [
+      "+1 (440) 360-7820"
+    ],
+    "emailCorporate": "lucas.morgan.220@aegis-solutions.com",
+    "emailPersonal": "lucas_morgan_220@gmail.com",
+    "address": "450 Mission St #Ste 120, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Tuesday-Saturday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 157,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1221",
+    "fullName": "Emily Wood",
+    "phones": [
+      "+1 (457) 383-7851"
+    ],
+    "emailCorporate": "emily.wood.221@aegis-solutions.com",
+    "emailPersonal": "emily_wood_221@gmail.com",
+    "address": "1603 Orrington Ave #Ste 121, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Rotational 4x10 (Mon-Thu)",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 164,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1222",
+    "fullName": "Matthew Sinha",
+    "phones": [
+      "+1 (474) 406-7882"
+    ],
+    "emailCorporate": "matthew.sinha.222@aegis-solutions.com",
+    "emailPersonal": "matthew_sinha_222@gmail.com",
+    "address": "191 Peachtree St NE #Ste 122, Atlanta, GA 30303",
+    "stateOfOrigin": "GA",
+    "workSchedule": "Rotational 4x10 (Tue-Fri)",
+    "shiftTiming": "Night (00:00 - 08:00)",
+    "totalLoggedHours": 171,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1223",
+    "fullName": "Victoria Lopez",
+    "phones": [
+      "+1 (491) 429-7913"
+    ],
+    "emailCorporate": "victoria.lopez.223@aegis-solutions.com",
+    "emailPersonal": "victoria_lopez_223@gmail.com",
+    "address": "127 Public Square #Ste 123, Cleveland, OH 44114",
+    "stateOfOrigin": "OH",
+    "workSchedule": "Weekend & Core (Thu-Sun)",
+    "shiftTiming": "Flex Core (09:00 - 17:00)",
+    "totalLoggedHours": 178,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1224",
+    "fullName": "Andrew Wright",
+    "phones": [
+      "+1 (508) 452-7944"
+    ],
+    "emailCorporate": "andrew.wright.224@aegis-solutions.com",
+    "emailPersonal": "andrew_wright_224@gmail.com",
+    "address": "450 Mission St #Ste 124, San Francisco, CA 94105",
+    "stateOfOrigin": "CA",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Morning (08:00 - 16:00)",
+    "totalLoggedHours": 139,
+    "missingFields": []
+  },
+  {
+    "id": "EMP-1225",
+    "fullName": "Zoey Phillips",
+    "phones": [
+      "+1 (525) 475-7975"
+    ],
+    "emailCorporate": "zoey.phillips.225@aegis-solutions.com",
+    "emailPersonal": "zoey_phillips_225@gmail.com",
+    "address": "1603 Orrington Ave #Ste 125, Evanston, IL 60201",
+    "stateOfOrigin": "IL",
+    "workSchedule": "Monday-Friday",
+    "shiftTiming": "Evening (16:00 - 00:00)",
+    "totalLoggedHours": 146,
+    "missingFields": []
+  }
+]
